@@ -17,7 +17,3 @@ This project is a merge of two earlier standalone projects:
 - TypeScript / NestJS
 - Prisma
 - JWT
-
-# Video Preview
-
-https://github.com/user-attachments/assets/d72dfb74-177b-49f4-9bb3-1ef334d79242
